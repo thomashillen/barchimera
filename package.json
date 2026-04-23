@@ -10,10 +10,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "deploy": "pnpm run build && wrangler deploy"
+    "start": "node server.js"
   },
   "dependencies": {
-    "@cloudflare/vite-plugin": "^1.26.0",
     "@tailwindcss/vite": "^4.1.18",
     "@tanstack/react-devtools": "latest",
     "@tanstack/react-query": "latest",
@@ -40,8 +39,7 @@
     "jsdom": "^28.1.0",
     "typescript": "^5.7.2",
     "vite": "^8.0.0",
-    "vitest": "^3.0.5",
-    "wrangler": "^4.70.0"
+    "vitest": "^3.0.5"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
